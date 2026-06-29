@@ -366,9 +366,13 @@ app.use((err, req, res, next) => {
     console.error('[API ERROR]', err);
     res.status(500).json({ error: 'An unexpected server error occurred.' });
 });
-app.listen(PORT, () => {
-    console.log(`====================================================`);
-    console.log(`[SERVER] GraphOne API running on: http://localhost:${PORT}`);
-    console.log(`[SERVER] Database Mode: ${db_1.db.isMock() ? 'MOCK / MEMORY' : 'LIVE POSTGRESQL'}`);
-    console.log(`====================================================`);
-});
+// Only start the server when run directly, not in Vercel serverless environment
+if (!process.env.VERCEL) {
+    app.listen(PORT, () => {
+        console.log(`====================================================`);
+        console.log(`[SERVER] GraphOne API running on: http://localhost:${PORT}`);
+        console.log(`[SERVER] Database Mode: ${db_1.db.isMock() ? 'MOCK / MEMORY' : 'LIVE POSTGRESQL'}`);
+        console.log(`====================================================`);
+    });
+}
+exports.default = app;
