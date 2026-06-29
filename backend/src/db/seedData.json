@@ -1,0 +1,506 @@
+{
+  "companies": [
+    {
+      "id": "c1b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "OpenAI",
+      "logo_url": "https://img.logo.dev/openai.com?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "OpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity.",
+      "website": "https://openai.com",
+      "founded_year": 2015,
+      "employees": 1200,
+      "valuation": 150000000000.00,
+      "stage": "Growth",
+      "is_verified": true,
+      "hq_location": "San Francisco, California, USA"
+    },
+    {
+      "id": "c2b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Anthropic",
+      "logo_url": "https://img.logo.dev/anthropic.com?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "Anthropic is an AI safety and research company that builds reliable, beneficial, and controllable AI systems.",
+      "website": "https://anthropic.com",
+      "founded_year": 2021,
+      "employees": 600,
+      "valuation": 40000000000.00,
+      "stage": "Growth",
+      "is_verified": true,
+      "hq_location": "San Francisco, California, USA"
+    },
+    {
+      "id": "c3b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Cursor",
+      "logo_url": "https://img.logo.dev/cursor.com?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "Cursor is an AI-powered code editor built for speed and developer productivity.",
+      "website": "https://cursor.com",
+      "founded_year": 2022,
+      "employees": 45,
+      "valuation": 10000000000.00,
+      "stage": "Unicorn",
+      "is_verified": true,
+      "hq_location": "San Francisco, California, USA"
+    },
+    {
+      "id": "c4b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Perplexity",
+      "logo_url": "https://img.logo.dev/perplexity.ai?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "Perplexity AI is an AI-chat-based conversational search engine that answers queries using natural language predictive text.",
+      "website": "https://perplexity.ai",
+      "founded_year": 2022,
+      "employees": 90,
+      "valuation": 18000000000.00,
+      "stage": "Unicorn",
+      "is_verified": true,
+      "hq_location": "San Francisco, California, USA"
+    },
+    {
+      "id": "c5b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "ElevenLabs",
+      "logo_url": "https://img.logo.dev/elevenlabs.io?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "ElevenLabs develops natural-sounding text-to-speech and voice-cloning software.",
+      "website": "https://elevenlabs.io",
+      "founded_year": 2022,
+      "employees": 80,
+      "valuation": 3000000000.00,
+      "stage": "Unicorn",
+      "is_verified": true,
+      "hq_location": "New York, USA"
+    },
+    {
+      "id": "c6b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Harvey",
+      "logo_url": "https://img.logo.dev/harvey.ai?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "Harvey is building the generative AI platform for professional services, starting with legal teams.",
+      "website": "https://harvey.ai",
+      "founded_year": 2022,
+      "employees": 110,
+      "valuation": 5000000000.00,
+      "stage": "Unicorn",
+      "is_verified": true,
+      "hq_location": "San Francisco, California, USA"
+    },
+    {
+      "id": "c7b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Synthesia",
+      "logo_url": "https://img.logo.dev/synthesia.io?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "Synthesia is the world's first AI video generation platform that turns text into video in minutes.",
+      "website": "https://synthesia.io",
+      "founded_year": 2017,
+      "employees": 150,
+      "valuation": 2000000000.00,
+      "stage": "Unicorn",
+      "is_verified": true,
+      "hq_location": "London, United Kingdom"
+    },
+    {
+      "id": "c8b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Luma AI",
+      "logo_url": "https://img.logo.dev/lumalabs.ai?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "Luma AI is building next-generation AI video and 3D models to make CGI quality visual creation accessible to everyone.",
+      "website": "https://lumalabs.ai",
+      "founded_year": 2021,
+      "employees": 35,
+      "valuation": 900000000.00,
+      "stage": "Series C",
+      "is_verified": true,
+      "hq_location": "Palo Alto, California, USA"
+    },
+    {
+      "id": "c9b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Mistral AI",
+      "logo_url": "https://img.logo.dev/mistral.ai?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "Mistral AI is an open-weights foundation model developer that delivers top-tier generative AI models to enterprises worldwide.",
+      "website": "https://mistral.ai",
+      "founded_year": 2023,
+      "employees": 60,
+      "valuation": 6000000000.00,
+      "stage": "Series B",
+      "is_verified": true,
+      "hq_location": "Paris, France"
+    },
+    {
+      "id": "ca1975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Clarity",
+      "logo_url": "https://img.logo.dev/clarity.ai?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "Clarity builds AI platforms for security, content safety, and trust validation.",
+      "website": "https://clarity.ai",
+      "founded_year": 2022,
+      "employees": 20,
+      "valuation": 150000000.00,
+      "stage": "Series A",
+      "is_verified": true,
+      "hq_location": "Tel Aviv, Israel"
+    },
+    {
+      "id": "ca2975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Lovable",
+      "logo_url": "https://img.logo.dev/lovable.dev?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "Lovable builds GPT Engineer, an AI tool that develops full-stack apps directly from user prompts.",
+      "website": "https://lovable.dev",
+      "founded_year": 2023,
+      "employees": 15,
+      "valuation": 180000000.00,
+      "stage": "Series A",
+      "is_verified": true,
+      "hq_location": "Stockholm, Sweden"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Sam Altman",
+      "avatar_url": "https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?auto=format&fit=crop&w=300&q=80",
+      "bio": "CEO and Co-founder of OpenAI.",
+      "company_id": "c1b975aa-43d5-45d2-9694-df7643f8e578"
+    },
+    {
+      "name": "Dario Amodei",
+      "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80",
+      "bio": "CEO and Co-founder of Anthropic. Former VP of Research at OpenAI.",
+      "company_id": "c2b975aa-43d5-45d2-9694-df7643f8e578"
+    },
+    {
+      "name": "Aravind Srinivas",
+      "avatar_url": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80",
+      "bio": "CEO and Co-founder of Perplexity AI. Former researcher at OpenAI and DeepMind.",
+      "company_id": "c4b975aa-43d5-45d2-9694-df7643f8e578"
+    }
+  ],
+  "investors": [
+    {
+      "id": "i1b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Sequoia Capital",
+      "logo_url": "https://img.logo.dev/sequoiacap.com?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "Sequoia Capital helps daring founders build legendary companies from idea to IPO and beyond.",
+      "founded_year": 1972,
+      "hq_location": "Menlo Park, California, USA",
+      "investment_thesis": "Sequoia partners with visionary founders building category-defining companies. Our focus is on technology and innovation that creates long-term impact and shapes the future.",
+      "co_investor_network": [
+        {"name": "a16z", "deals": 24},
+        {"name": "Lightspeed", "deals": 18},
+        {"name": "Accel", "deals": 14},
+        {"name": "Index Ventures", "deals": 12},
+        {"name": "General Catalyst", "deals": 10},
+        {"name": "Kleiner Perkins", "deals": 9}
+      ],
+      "stage_evolution": {
+        "Seed": 25,
+        "Series A": 45,
+        "Series B": 20,
+        "Growth": 10
+      }
+    },
+    {
+      "id": "i2b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Andreessen Horowitz",
+      "logo_url": "https://img.logo.dev/a16z.com?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "Andreessen Horowitz (known as a16z) is a stage-agnostic venture capital firm that backs bold entrepreneurs building the future.",
+      "founded_year": 2009,
+      "hq_location": "Menlo Park, California, USA",
+      "investment_thesis": "Software is eating the world, and AI is programming the software. We invest across infrastructure, application layers, and tech bio.",
+      "co_investor_network": [
+        {"name": "Sequoia", "deals": 24},
+        {"name": "Lightspeed", "deals": 16},
+        {"name": "Founders Fund", "deals": 15}
+      ],
+      "stage_evolution": {
+        "Seed": 35,
+        "Series A": 30,
+        "Series B": 20,
+        "Growth": 15
+      }
+    },
+    {
+      "id": "i3b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Lightspeed Venture Partners",
+      "logo_url": "https://img.logo.dev/lsvp.com?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "Lightspeed Venture Partners is a multi-stage venture capital firm focused on accelerating disruptive innovations.",
+      "founded_year": 2000,
+      "hq_location": "Menlo Park, California, USA",
+      "investment_thesis": "We partner with exceptional founders in enterprise, consumer, health, and frontier technologies.",
+      "co_investor_network": [
+        {"name": "Sequoia", "deals": 18},
+        {"name": "a16z", "deals": 16},
+        {"name": "Accel", "deals": 12}
+      ],
+      "stage_evolution": {
+        "Seed": 30,
+        "Series A": 40,
+        "Series B": 20,
+        "Growth": 10
+      }
+    },
+    {
+      "id": "i4b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Khosla Ventures",
+      "logo_url": "https://img.logo.dev/khoslaventures.com?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "Khosla Ventures provides venture assistance and strategic advice to entrepreneurs working on breakthrough technologies.",
+      "founded_year": 2004,
+      "hq_location": "Menlo Park, California, USA",
+      "investment_thesis": "We prefer technology risk over market risk. We seek projects that are experimental but have the potential to change society.",
+      "co_investor_network": [
+        {"name": "a16z", "deals": 12},
+        {"name": "Sequoia", "deals": 10}
+      ],
+      "stage_evolution": {
+        "Seed": 40,
+        "Series A": 30,
+        "Series B": 20,
+        "Growth": 10
+      }
+    },
+    {
+      "id": "i5b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Accel",
+      "logo_url": "https://img.logo.dev/accel.com?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "Accel is a leading venture capital firm that partners with exceptional founders from inception through all phases of growth.",
+      "founded_year": 1983,
+      "hq_location": "Palo Alto, California, USA",
+      "investment_thesis": "We are long-term partners who believe in company building. We back entrepreneurs across software, infrastructure, and consumer internet.",
+      "co_investor_network": [
+        {"name": "Sequoia", "deals": 14},
+        {"name": "Lightspeed", "deals": 12}
+      ],
+      "stage_evolution": {
+        "Seed": 20,
+        "Series A": 50,
+        "Series B": 20,
+        "Growth": 10
+      }
+    },
+    {
+      "id": "i6b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "General Catalyst",
+      "logo_url": "https://img.logo.dev/generalcatalyst.com?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "description": "General Catalyst is a venture capital firm that invests in powerful, positive change that endures.",
+      "founded_year": 2000,
+      "hq_location": "Cambridge, Massachusetts, USA",
+      "investment_thesis": "We support collaborative creators building companies that improve our digital infrastructure and social systems.",
+      "co_investor_network": [
+        {"name": "Sequoia", "deals": 10},
+        {"name": "a16z", "deals": 10}
+      ],
+      "stage_evolution": {
+        "Seed": 45,
+        "Series A": 30,
+        "Series B": 15,
+        "Growth": 10
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "p1b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "ChatGPT",
+      "tagline": "Conversational AI agent by OpenAI.",
+      "description": "A conversational AI chatbot that uses LLMs to chat, solve problems, code, and generate creative outputs.",
+      "logo_url": "https://img.logo.dev/openai.com?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "category": "Chat",
+      "pricing_model": "Freemium",
+      "rating": 4.80,
+      "company_id": "c1b975aa-43d5-45d2-9694-df7643f8e578"
+    },
+    {
+      "id": "p2b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Claude",
+      "tagline": "Reliable and safe AI companion by Anthropic.",
+      "description": "Claude is Anthropic's flagship AI chatbot, designed to be highly reliable, helpful, and safe for enterprise workflows.",
+      "logo_url": "https://img.logo.dev/anthropic.com?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "category": "Chat",
+      "pricing_model": "Freemium",
+      "rating": 4.70,
+      "company_id": "c2b975aa-43d5-45d2-9694-df7643f8e578"
+    },
+    {
+      "id": "p3b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Cursor Editor",
+      "tagline": "The AI-first Code Editor.",
+      "description": "An editor built on VS Code with deeply integrated AI features that helps you write, edit, and navigate code exponentially faster.",
+      "logo_url": "https://img.logo.dev/cursor.com?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "category": "Coding",
+      "pricing_model": "Freemium",
+      "rating": 4.90,
+      "company_id": "c3b975aa-43d5-45d2-9694-df7643f8e578"
+    },
+    {
+      "id": "p4b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Sora",
+      "tagline": "OpenAI's text-to-video generative model.",
+      "description": "An AI model that can create realistic and imaginative video scenes from text instructions, supporting up to 60-second clips.",
+      "logo_url": "https://img.logo.dev/openai.com?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "category": "Video",
+      "pricing_model": "Paid",
+      "rating": 4.60,
+      "company_id": "c1b975aa-43d5-45d2-9694-df7643f8e578"
+    },
+    {
+      "id": "p5b975aa-43d5-45d2-9694-df7643f8e578",
+      "name": "Voice Box",
+      "tagline": "AI text-to-speech converter.",
+      "description": "A top-tier AI audio engine that produces hyper-realistic voice-overs from standard text input in seconds.",
+      "logo_url": "https://img.logo.dev/elevenlabs.io?token=pk_Yn4wX-p0T-uSg0aPsw7dSw",
+      "category": "Audio",
+      "pricing_model": "Freemium",
+      "rating": 4.85,
+      "company_id": "c5b975aa-43d5-45d2-9694-df7643f8e578"
+    }
+  ],
+  "funding_rounds": [
+    {
+      "id": "f1b975aa-43d5-45d2-9694-df7643f8e578",
+      "company_id": "c1b975aa-43d5-45d2-9694-df7643f8e578",
+      "amount": 40000000000.00,
+      "stage": "Series F",
+      "announced_date": "2025-03-15",
+      "valuation_at_round": 150000000000.00,
+      "investors": [
+        {"id": "i2b975aa-43d5-45d2-9694-df7643f8e578", "is_lead": true, "name": "Andreessen Horowitz"},
+        {"id": "i4b975aa-43d5-45d2-9694-df7643f8e578", "is_lead": false, "name": "Khosla Ventures"}
+      ]
+    },
+    {
+      "id": "f2b975aa-43d5-45d2-9694-df7643f8e578",
+      "company_id": "c2b975aa-43d5-45d2-9694-df7643f8e578",
+      "amount": 4000000000.00,
+      "stage": "Series E",
+      "announced_date": "2025-03-10",
+      "valuation_at_round": 40000000000.00,
+      "investors": [
+        {"id": "i3b975aa-43d5-45d2-9694-df7643f8e578", "is_lead": true, "name": "Lightspeed Venture Partners"}
+      ]
+    },
+    {
+      "id": "f3b975aa-43d5-45d2-9694-df7643f8e578",
+      "company_id": "c3b975aa-43d5-45d2-9694-df7643f8e578",
+      "amount": 900000000.00,
+      "stage": "Series C",
+      "announced_date": "2025-02-28",
+      "valuation_at_round": 10000000000.00,
+      "investors": [
+        {"id": "i2b975aa-43d5-45d2-9694-df7643f8e578", "is_lead": false, "name": "Andreessen Horowitz"}
+      ]
+    },
+    {
+      "id": "f4b975aa-43d5-45d2-9694-df7643f8e578",
+      "company_id": "c4b975aa-43d5-45d2-9694-df7643f8e578",
+      "amount": 500000000.00,
+      "stage": "Series D",
+      "announced_date": "2025-01-20",
+      "valuation_at_round": 18000000000.00,
+      "investors": [
+        {"id": "i1b975aa-43d5-45d2-9694-df7643f8e578", "is_lead": false, "name": "Sequoia Capital"},
+        {"id": "i2b975aa-43d5-45d2-9694-df7643f8e578", "is_lead": false, "name": "Andreessen Horowitz"}
+      ]
+    },
+    {
+      "id": "f5b975aa-43d5-45d2-9694-df7643f8e578",
+      "company_id": "c5b975aa-43d5-45d2-9694-df7643f8e578",
+      "amount": 180000000.00,
+      "stage": "Series C",
+      "announced_date": "2025-01-15",
+      "valuation_at_round": 3000000000.00,
+      "investors": [
+        {"id": "i6b975aa-43d5-45d2-9694-df7643f8e578", "is_lead": true, "name": "General Catalyst"}
+      ]
+    },
+    {
+      "id": "f6b975aa-43d5-45d2-9694-df7643f8e578",
+      "company_id": "c6b975aa-43d5-45d2-9694-df7643f8e578",
+      "amount": 150000000.00,
+      "stage": "Series D",
+      "announced_date": "2024-05-24",
+      "valuation_at_round": 5000000000.00,
+      "investors": [
+        {"id": "i1b975aa-43d5-45d2-9694-df7643f8e578", "is_lead": true, "name": "Sequoia Capital"}
+      ]
+    },
+    {
+      "id": "f7b975aa-43d5-45d2-9694-df7643f8e578",
+      "company_id": "c8b975aa-43d5-45d2-9694-df7643f8e578",
+      "amount": 90000000.00,
+      "stage": "Series C",
+      "announced_date": "2024-04-12",
+      "valuation_at_round": 900000000.00,
+      "investors": [
+        {"id": "i1b975aa-43d5-45d2-9694-df7643f8e578", "is_lead": false, "name": "Sequoia Capital"}
+      ]
+    },
+    {
+      "id": "f8b975aa-43d5-45d2-9694-df7643f8e578",
+      "company_id": "c9b975aa-43d5-45d2-9694-df7643f8e578",
+      "amount": 60000000.00,
+      "stage": "Series B",
+      "announced_date": "2024-03-24",
+      "valuation_at_round": 6000000000.00,
+      "investors": [
+        {"id": "i1b975aa-43d5-45d2-9694-df7643f8e578", "is_lead": true, "name": "Sequoia Capital"}
+      ]
+    },
+    {
+      "id": "f9b975aa-43d5-45d2-9694-df7643f8e578",
+      "company_id": "ca1975aa-43d5-45d2-9694-df7643f8e578",
+      "amount": 15000000.00,
+      "stage": "Series A",
+      "announced_date": "2024-01-10",
+      "valuation_at_round": 150000000.00,
+      "investors": [
+        {"id": "i1b975aa-43d5-45d2-9694-df7643f8e578", "is_lead": true, "name": "Sequoia Capital"}
+      ]
+    },
+    {
+      "id": "fa2975aa-43d5-45d2-9694-df7643f8e578",
+      "company_id": "ca2975aa-43d5-45d2-9694-df7643f8e578",
+      "amount": 45000000.00,
+      "stage": "Series A",
+      "announced_date": "2025-03-05",
+      "valuation_at_round": 180000000.00,
+      "investors": [
+        {"id": "i5b975aa-43d5-45d2-9694-df7643f8e578", "is_lead": true, "name": "Accel"}
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "Cursor raises $900M Series C led by Thrive Capital to build the future of AI programming",
+      "summary": "AI code editor developer Cursor has announced a massive $900M funding round as developer adoption explodes.",
+      "url": "https://techcrunch.com",
+      "source": "TechCrunch",
+      "published_at": "2026-06-29T17:00:00Z",
+      "company_id": "c3b975aa-43d5-45d2-9694-df7643f8e578"
+    },
+    {
+      "title": "Anthropic pulls in $4B Series E from Amazon to secure foundation model scaling",
+      "summary": "Anthropic continues to fund its heavy capital requirements for model scaling with another massive Amazon backing.",
+      "url": "https://venturebeat.com",
+      "source": "VentureBeat",
+      "published_at": "2026-06-29T15:00:00Z",
+      "company_id": "c2b975aa-43d5-45d2-9694-df7643f8e578"
+    },
+    {
+      "title": "Sequoia Capital increases AI footprint with a string of new investments",
+      "summary": "Sequoia's investment thesis focuses heavily on AI agents and infrastructure in a massive surge of late and early-stage deals.",
+      "url": "https://bloomberg.com",
+      "source": "Bloomberg",
+      "published_at": "2026-06-28T09:00:00Z",
+      "company_id": "c6b975aa-43d5-45d2-9694-df7643f8e578"
+    }
+  ],
+  "jobs": [
+    {
+      "title": "Senior AI Infrastructure Engineer",
+      "company_id": "c1b975aa-43d5-45d2-9694-df7643f8e578",
+      "location": "San Francisco, CA (Hybrid)",
+      "salary_range": "$220,000 - $310,000"
+    },
+    {
+      "title": "Founding Developer Advocate",
+      "company_id": "c3b975aa-43d5-45d2-9694-df7643f8e578",
+      "location": "Remote (US)",
+      "salary_range": "$140,000 - $190,000"
+    },
+    {
+      "title": "Lead Researcher - LLM Safety",
+      "company_id": "c2b975aa-43d5-45d2-9694-df7643f8e578",
+      "location": "Seattle, WA",
+      "salary_range": "$240,000 - $350,000"
+    }
+  ]
+}
